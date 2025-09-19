@@ -43,7 +43,14 @@ class Operaciones:
         else:
             self.resultado = "Error: Módulo entre cero no permitido"
     
-   
+    def potencia(self):
+        self.resultado = f"{self.num1} elevado a la {self.num2} es igual a {self.num1 ** self.num2}"
+
+    def raiz_cuadrada(self):
+        if self.num1 >= 0:
+            self.resultado = f"La raíz cuadrada de {self.num1} es igual a {math.sqrt(self.num1)}"
+        else:
+            self.resultado = "Error: No se puede calcular la raíz cuadrada de un número negativo"
     
     def mostrarResultado(self):
         print(self.resultado)
