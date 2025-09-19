@@ -28,6 +28,10 @@ def main():
         elif opcion == "5":
             op.modulo()
         elif opcion == "6":
+            op.potencia()
+        elif opcion == "7":
+            op.raiz_cuadrada()
+        elif opcion == "8":
             print("Saliendo del programa...")
             break
         else:
@@ -38,4 +42,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
